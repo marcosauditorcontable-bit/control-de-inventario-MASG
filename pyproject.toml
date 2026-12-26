@@ -1,0 +1,18 @@
+[project]
+name = "control-inventario-masg"
+version = "1.0.0"
+description = "Control de Inventario MASG - Micro app offline para pequeños comerciantes y talleres"
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.2",
+    "openpyxl>=3.1.0",
+]
+
+[tool.flet]
+org = "com.masg.inventario"
+product = "Inventario MASG"
+company = "MASG"
+copyright = "Copyright (C) 2026 MASG"
+
+[tool.flet.app]
+path = "."
